@@ -1,21 +1,20 @@
 ---
 layout: page
-title: Disclaimer & Affiliate Disclosure
-permalink: /disclaimer/
+title: About ParentingCents SG
+permalink: /about/
 ---
 
-*Last updated: December 2026*
+Welcome to **ParentingCents SG**—practical money guides, government grant breakdowns, and honest parent insights for raising kids in Singapore.
 
-## General Information Only (Not Financial Advice)
-All content published on **ParentingCents SG** (`[Your Custom Domain]`) is for **informational and educational purposes only**. We are not licensed financial advisers, tax consultants, or legal professionals under the Monetary Authority of Singapore (MAS).
+## Why We Started
+Raising a family in Singapore comes with real financial trade-offs: infant care fees, Child Development Account (CDA) optimisation, enrichment costs, and the constant debate over bulk-buying essentials locally versus across the border. Official policy pages are accurate, but they rarely answer how real families actually navigate the numbers day to day.
 
-While we strive to keep grant figures, government scheme criteria, and cost comparisons accurate and up to date, policies and prices change. Always verify official eligibility criteria and figures directly with the relevant Singapore government agencies (such as MSF, IRAS, or ECDA) or consult a qualified professional before making financial decisions.
+ParentingCents SG bridges that gap. We curate real-world experiences, pain points, and money-saving strategies shared by local parents, verify them against official Singapore guidelines, and turn them into clear, actionable guides.
 
-## Community-Sourced Insights
-Some articles on this site synthesize and summarize publicly shared experiences from parenting communities alongside official data. Individual costs and experiences vary widely depending on household income, location, and family circumstances.
+## What You Will Find Here
+* **Grants & Reliefs:** Straightforward breakdowns of schemes like the Child Development Account (CDA), Child LifeSG Credits, and working parent tax reliefs.
+* **Childcare & Preschool Costs:** Real comparisons of infant care, anchor operators, and private preschools across Singapore.
+* **Everyday Lobangs & Arbitrage:** Honest price comparisons on diapers, milk powder, groceries, and family-friendly deals.
 
-## Affiliate Disclosure
-To keep this website free to read, ParentingCents SG participates in affiliate marketing programs (such as Shopee and Lazada Affiliate Programs). This means that if you click on certain product links and make a purchase, we may earn a small commission at **no extra cost to you**. We only link to products or deals we believe are genuinely useful to Singapore parents.
-
-## External Links
-Our website contains links to external websites (including official government portals and third-party merchants). We are not responsible for the content, privacy practices, or availability of those external sites.
+## Get in Touch
+Have a tip, a correction, or a topic you want us to break down? Reach out at **[your-email@example.com]**.
