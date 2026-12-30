@@ -1,12 +1,15 @@
 title: ParentingCents SG
 description: Practical money guides, government grant breakdowns, and honest parent insights for raising kids in Singapore.
-theme: minima
+remote_theme: "mmistakes/minimal-mistakes@4.26.2"
+minimal_mistakes_skin: "air"   # Options: default, air, contrast, dark, dirt, neon, mint, plum, sunrise
 
-# This puts your pages in the top navigation bar automatically
+plugins:
+  - jekyll-include-cache
+
+# Puts your mandatory pages in the top nav bar
 header_pages:
   - about.md
   - disclaimer.md
   - privacy-policy.md
 
-# Clean URLs for your blog posts
 permalink: /:categories/:title/
