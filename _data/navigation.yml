@@ -1,0 +1,10 @@
+# main links shown in the top sticky bar (collapses to hamburger on phones)
+main:
+  - title: "Grants & Reliefs"
+    url: /categories/#grants-and-reliefs
+  - title: "Preschool Costs"
+    url: /categories/#preschool-and-childcare
+  - title: "Lobangs"
+    url: /categories/#lobangs-and-jb-runs
+  - title: "About"
+    url: /about/
