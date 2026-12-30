@@ -23,7 +23,7 @@ feature_row:
     url: "/categories/#lobangs-and-jb-runs"
     btn_label: "See Lobangs"
     btn_class: "btn--primary"
-    - title: "Insurance Test"
+  - title: "Insurance Test"
     excerpt: "Shield plans, hospitalisation coverage, and endowment tips for kids."
     url: "/categories/#insurance-and-savings"
     btn_label: "Learn More"
