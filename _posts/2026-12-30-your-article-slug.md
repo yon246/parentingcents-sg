@@ -17,6 +17,10 @@ Write your first main point here. Keep paragraphs short (2–3 sentences) for ea
 
 ## Section 2: Cost Comparison
 
+
+<img width="726" height="380" alt="image" src="https://github.com/user-attachments/assets/2dd99013-d8c3-4166-adcc-8fdcd261a0ae" />
+
+
 | Item | SG Price | JB Price |
 | :--- | :--- | :--- |
 | Diapers (XL) | $22 | $16 |
